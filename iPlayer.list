@@ -1,0 +1,13 @@
+#iPlayer
+DOMAIN-SUFFIX,bbc.co.uk
+DOMAIN-SUFFIX,bbci.co.uk
+DOMAIN-SUFFIX,bbc.com
+DOMAIN-SUFFIX,bbc.co
+DOMAIN-SUFFIX,bbc.in
+DOMAIN-SUFFIX,bbc.net.uk
+DOMAIN-SUFFIX,bbctvapps.co.uk
+DOMAIN-SUFFIX,bidi.net.uk
+DOMAIN-KEYWORD,uk-live
+DOMAIN-KEYWORD,bbcfmt
+DOMAIN,vod-dash-ww-live.akamaized.net
+DOMAIN,vod-hls-ww-live.akamaized.net
